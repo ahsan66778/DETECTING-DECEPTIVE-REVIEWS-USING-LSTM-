@@ -1,0 +1,22 @@
+# ================================================
+# Fake Review Detection Project - Requirements
+# CPU Only Version
+# ================================================
+
+# ================================================
+# Torch CPU - Alag command se install karo:
+#
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+#
+# Phir yeh file use karo:
+#   pip install -r requirements.txt
+# ================================================
+
+transformers==4.40.0
+pandas==2.2.2
+numpy==1.26.4
+tqdm==4.66.2
+sentencepiece==0.2.0
+streamlit
+scikit-learn
+joblib
